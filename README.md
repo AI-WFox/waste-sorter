@@ -1,3 +1,17 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/banner-dark.png">
+    <img alt="KHKT waste sorter: camera-based 7-class waste classifier driving an ESP32 sorting bin" src="docs/banner-light.png" width="100%">
+  </picture>
+</p>
+
+<p align="center">
+  <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-VGG16-ee4c2c">
+  <img alt="OpenCV" src="https://img.shields.io/badge/OpenCV-real--time-1f6f8b">
+  <img alt="ESP32" src="https://img.shields.io/badge/hardware-ESP32-5d6670">
+  <img alt="science fair" src="https://img.shields.io/badge/science%20fair-2023-a06400">
+</p>
+
 # AI Waste Sorting (KHKT 2023)
 
 A camera-based waste classifier that sorts items into **7 classes**
