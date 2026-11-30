@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/banner-dark.png">
-    <img alt="KHKT waste sorter: camera-based 7-class waste classifier driving an ESP32 sorting bin" src="docs/banner-light.png" width="100%">
+    <img alt="waste-sorter: camera-based 7-class waste classifier driving an ESP32 sorting bin" src="docs/banner-light.png" width="100%">
   </picture>
 </p>
 
