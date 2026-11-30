@@ -6,10 +6,10 @@
 </p>
 
 <p align="center">
-  <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-VGG16-ee4c2c">
-  <img alt="OpenCV" src="https://img.shields.io/badge/OpenCV-real--time-1f6f8b">
-  <img alt="ESP32" src="https://img.shields.io/badge/hardware-ESP32-5d6670">
-  <img alt="science fair" src="https://img.shields.io/badge/science%20fair-2023-a06400">
+  <a href="https://pytorch.org/"><img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-VGG16-ee4c2c"></a>
+  <a href="https://opencv.org/"><img alt="OpenCV" src="https://img.shields.io/badge/OpenCV-real--time-1f6f8b"></a>
+  <a href="https://www.espressif.com/en/products/socs/esp32"><img alt="ESP32" src="https://img.shields.io/badge/hardware-ESP32-5d6670"></a>
+  <a href="docs/report/waste-sorter-report-vi.pdf"><img alt="science fair" src="https://img.shields.io/badge/science%20fair-2023-a06400"></a>
 </p>
 
 # AI Waste Sorting (KHKT 2023)
