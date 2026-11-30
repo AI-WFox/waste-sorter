@@ -39,7 +39,7 @@ routes the item to the matching bin once the same label holds for 5 seconds.
 
 ![ESP32 wiring with sensors and relay](docs/wiring.jpg)
 
-The full design, flowcharts and test photos are in the report PDF.
+The full design, flowcharts and test photos are in the [report PDF](docs/report/waste-sorter-report-vi.pdf) (Vietnamese).
 
 ## Files
 
@@ -49,8 +49,8 @@ The full design, flowcharts and test photos are in the report PDF.
 | `bieudo.ipynb` | Charts: per-class precision, recall and F1 |
 | `Run.py` | Real-time webcam inference with OpenCV |
 | `modelmodel7classvgg16.h5` | Trained weights (PyTorch `state_dict`, stored with Git LFS) |
-| `Mô hình phân loại rác tích hợp công nghệ AI KTAM.pdf` | Full project report (Vietnamese, 33 pages) |
-| `Lưu đồ mô hình.drawio`, `Lưu đồ thuật toán.drawio` | System and algorithm flowcharts (open with diagrams.net) |
+| `docs/report/waste-sorter-report-vi.pdf` | Full project report (Vietnamese, 33 pages) |
+| `docs/report/*.drawio` | System and algorithm flowcharts (open with diagrams.net) |
 
 ## Run
 
